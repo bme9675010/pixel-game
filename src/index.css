@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  --pixel-bg: #222;
+  --pixel-text: #fff;
+  --pixel-primary: #00ff00; /* Neon Green */
+  --pixel-secondary: #ff00ff; /* Hot Pink */
+  --pixel-accent: #ffff00; /* Yellow */
+  --pixel-border: 4px solid #fff;
+  --pixel-shadow: 4px 4px 0px #000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Press Start 2P', cursive;
+  background-color: var(--pixel-bg);
+  color: var(--pixel-text);
+  line-height: 1.5;
+  image-rendering: pixelated;
+  -webkit-font-smoothing: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+    font-family: inherit;
+}
+
+.pixel-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
